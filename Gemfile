@@ -43,7 +43,7 @@ gem "mail"
 
 
 # import/export excel
-gem "caxlsx", "~> 3.2.0"
+gem "caxlsx", "~> 4.4.0"
 gem "caxlsx_rails", "~> 0.6.3"
 # Ransack filters
 gem "ransack", "~> 4.2.1"
