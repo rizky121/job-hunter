@@ -16,7 +16,7 @@ These instructions will get you a copy of the project up and running on your loc
 
 1. Clone the repo
    ```sh
-   git clone https://github.com/your_username/job_hunter.git
+   git clone git@github.com:rizky121/job-hunter.git
    ```
 2. Install gems
    ```sh
