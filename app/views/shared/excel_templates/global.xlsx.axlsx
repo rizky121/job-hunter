@@ -1,0 +1,41 @@
+wb = xlsx_package.workbook
+wb.styles do |style|
+  # default style
+  head_row  = style.add_style b: true, alignment: { horizontal: :center }
+  note_text = style.add_style b: true, alignment: { wrap_text: true }
+  wrap_text = style.add_style          alignment: { wrap_text: true }
+
+  wb.add_worksheet do |sheet|
+    sheet.add_row @headers
+    sheet.row_style 0, head_row
+
+    @items.each do |item|
+      row_data = []
+      @headers.each do |item_attribute|
+        data_type = item_attribute.split(" - ")[-1].to_s.downcase
+        row_datum = case data_type
+        when "date"
+          date_formater(item[item_attribute])
+        when "datetime"
+          date_formater(item[item_attribute], "%d/%m/%Y %H:%M %p")
+        when "boolean"
+          label_condition(item[item_attribute])
+        else
+          item[item_attribute]
+        end
+        row_data << row_datum
+      end
+
+      sheet.add_row row_data, style: wrap_text
+    end
+
+    if @export_notes.present? && @export_notes.instance_of?(Array)
+      3.times { sheet.add_row [ "" ], style: note_text }
+
+      sheet.add_row [ "Note: " ], style: note_text
+      @export_notes.each { |note| sheet.add_row [ note ], style: note_text }
+      # total_cell = (@items.count - 1) + (3 + @export_notes.count)
+      # sheet.merge_cells sheet.rows[total_cell].cells[(1..20)]
+    end
+  end
+end

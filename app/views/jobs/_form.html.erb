@@ -1,0 +1,52 @@
+<%= form_with(model: job) do |form|
+  if job.errors.any?
+  %><div id="error_explanation">
+      <h2><%= pluralize(job.errors.count, "error") %> prohibited this job from being saved:</h2>
+
+      <ul>
+        <% job.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div class="field">
+    <%= form.label :title %>
+    <%= form.text_field :title %>
+  </div>
+
+  <div class="field">
+    <%= form.label :company_id %>
+    <%= form.collection_select :company_id, Company.all, :id, :name, prompt: true %>
+  </div>
+
+  <div class="field">
+    <%= form.label :location %>
+    <%= form.text_field :location %>
+  </div>
+
+  <div class="field">
+    <%= form.label :salary_range %>
+    <%= form.text_field :salary_range %>
+  </div>
+
+  <div class="field">
+    <%= form.label :posted_date %>
+    <%= form.date_field :posted_date %>
+  </div>
+
+  <div class="field">
+    <%= form.label :job_url %>
+    <%= form.text_field :job_url %>
+  </div>
+
+  <div class="field">
+    <%= form.label :description %>
+    <%= form.text_area :description %>
+  </div>
+
+  <div class="actions">
+    <%= form.submit %>
+  </div>
+<% end %>

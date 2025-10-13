@@ -1,0 +1,14 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  pool: <%= ENV.fetch("RAILS_MAX_DB_THREADS") { 5 } %>
+
+development:
+  <<: *default
+  database: job_hunter_dev
+  username:
+  password:
+
+test:
+  <<: *default
+  url: <%= ENV.fetch("DATABASE_URL") { "postgres://postgres:postgres@localhost:5432/job_hunter_test" } %>

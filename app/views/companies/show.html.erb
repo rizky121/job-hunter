@@ -1,0 +1,43 @@
+<p id="notice"><%= notice %></p>
+
+<p>
+  <strong>Name:</strong>
+  <%= @company.name %>
+</p>
+
+<p>
+  <strong>Logo Url:</strong>
+  <%= @company.logo_url %>
+</p>
+
+<h2>Jobs Posted by <%= @company.name %> (<%= @company.jobs.count %>)</h2>
+
+<% if @company.jobs.any? %>
+  <table class="table">
+    <thead>
+      <tr>
+        <th>Title</th>
+        <th>Location</th>
+        <th>Posted Date</th>
+        <th>Salary Range</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody>
+      <% @company.jobs.each do |job| %>
+        <tr>
+          <td><%= job.title %></td>
+          <td><%= job.location %></td>
+          <td><%= job.posted_date %></td>
+          <td><%= job.salary_range %></td>
+          <td><%= link_to 'Show', job %></td>
+        </tr>
+      <% end %>
+    </tbody>
+  </table>
+<% else %>
+  <p>No jobs posted by this company yet.</p>
+<% end %>
+
+<%= link_to 'Edit', edit_company_path(@company) %> |
+<%= link_to 'Back', companies_path %>

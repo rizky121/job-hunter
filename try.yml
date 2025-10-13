@@ -1,0 +1,82 @@
+rake 'jobs:extract_from_eml[lib/job_street_mails/20231119-Junior Interior Designer + 19 lowongan kerja baru -3281.eml]'
+rake 'jobs:extract_from_eml[lib/job_street_mails/20250607-Staf Analisis Laboratorium + 19 lowongan kerja bar-45.eml]'
+rake 'jobs:extract_from_eml[lib/job_street_mails/20250917-Backend Developer [Anda kandidat kuat!] + 19 lowon-89.eml]'
+rake 'jobs:extract_from_eml[lib/job_street_mails/20250710-IT Staff + 19 lowongan kerja baru - Peringatan Pek-7575.eml]'
+
+
+rake 'jobs:extract_from_eml[lib/job_street_mails/20250710-IT Staff + 19 lowongan kerja baru - Peringatan Pek-7575.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250711-Webtoon Typesetter (Freelance) [Anda kandidat kuat-1773.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250712-IT Staff + 19 lowongan kerja baru - Peringatan Pek-98.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250714-UI _ UX (IT) + 19 lowongan kerja baru - Peringatan-3398.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250715-Webtoon Typesetter (Freelance) [Anda kandidat kuat-4022.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250716-Teknisi Jaringan [Anda kandidat kuat!] + 19 lowong-3703.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250717-IT Support [Anda kandidat kuat!] + 19 lowongan bar-1251.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250718-Staff IT _ Web Developer [Anda kandidat kuat!] + 1-346.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250719-Software Technical Support [Anda kandidat kuat!] +-7555.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250720-Staff IT _ Web Developer [Anda kandidat kuat!] + 1-662.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250721-Software Technical Support [Anda kandidat kuat!] +-3586.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250722-Staff IT _ Web Developer [Anda kandidat kuat!] + 1-7361.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250723-IT Operation & EDP Support Staff [Anda kandidat ku-6373.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250724-PYTHON DEVELOPER [Anda kandidat kuat!] + 19 lowong-148.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250725-Programmer (Frontend & Backend Developer) [Anda ka-2319.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250726-Staff Engineering + 19 lowongan kerja baru - Perin-490.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250727-Programmer (Frontend & Backend Developer) [Anda ka-886.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250728-Project Manager + 19 lowongan kerja baru - Peringa-2683.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250729-Backend Developer [Anda kandidat kuat!] + 19 lowon-7743.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250730-Programmer (Frontend & Backend Developer) [Anda ka-2819.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250731-Web Java Developer [Anda kandidat kuat!] + 19 lowo-402.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250801-Design Dies Stamping + 19 lowongan kerja baru - Pe-483.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250802-Backend Developer [Anda kandidat kuat!] + 19 lowon-972.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250803-Web Java Developer [Anda kandidat kuat!] + 19 lowo-3523.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250804-Backend Developer [Anda kandidat kuat!] + 19 lowon-1700.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250805-Web Java Developer [Anda kandidat kuat!] + 19 lowo-2325.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250806-Web Java Developer [Anda kandidat kuat!] + 19 lowo-718.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250807-Backend Developer [Anda kandidat kuat!] + 19 lowon-7463.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250808-Backend Developer [Anda kandidat kuat!] + 19 lowon-237.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250809-ROBOTIC SENIOR ENGINEER + 19 lowongan kerja baru --9.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250810-Backend Developer [Anda kandidat kuat!] + 19 lowon-7193.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250811-SUPERVISOR MAINTENANCE ELECTRIC + 19 lowongan kerj-3827.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250812-Backend Developer [Anda kandidat kuat!] + 19 lowon-10.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250813-Technical Staff (R&D) [Anda kandidat kuat!] + 19 l-195.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250814-Web Application Developer [Anda kandidat kuat!] + -360.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250815-IT Programmer [Anda kandidat kuat!] + 19 lowongan -472.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250816-HVAC ENGINEERING (DESIGN) + 19 lowongan kerja baru-1882.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250817-Part-Time Web Developer (Remote) [Anda kandidat ku-3084.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250818-PROGRAMMER - IT SUPPORT [Anda kandidat kuat!] + 19-971.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250819-Senior Full Stack Developer [Anda kandidat kuat!] -565.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250820-Part-Time Web Developer (Remote) [Anda kandidat ku-2176.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250821-Backend Developer [Anda kandidat kuat!] + 19 lowon-7601.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250822-Backend Developer [Anda kandidat kuat!] + 19 lowon-892.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250823-Backend Developer [Anda kandidat kuat!] + 19 lowon-1163.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250824-IT Engineer [Anda kandidat kuat!] + 19 lowongan ba-624.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250826-Web Developer [Anda kandidat kuat!] + 19 lowongan -1922.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250827-Backend Developer [Anda kandidat kuat!] + 19 lowon-479.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250828-Senior Fullstack Backend Developer [Anda kandidat -700.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250829-Backend Developer [Anda kandidat kuat!] + 19 lowon-694.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250830-Senior Fullstack Backend Developer [Anda kandidat -308.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250831-Backend Developer [Anda kandidat kuat!] + 19 lowon-4868.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250901-Web Developer + 19 lowongan kerja baru - Peringata-394.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250902-IT Web Developer [Anda kandidat kuat!] + 19 lowong-467.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250903-Mechatronics Engineer + 19 lowongan kerja baru - P-46.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250904-Project Control + 19 lowongan kerja baru - Peringa-7882.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250905-IT Web Developer [Anda kandidat kuat!] + 19 lowong-2796.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250906-WebMethods Developer [Anda kandidat kuat!] + 19 lo-7990.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250907-Backend Developer [Anda kandidat kuat!] + 19 lowon-216.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250908-WebMethods Developer [Anda kandidat kuat!] + 19 lo-175.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250909-Teknisi + 19 lowongan kerja baru - Peringatan Peke-2195.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250910-API Developer [Anda kandidat kuat!] + 19 lowongan -59.eml]'
+ rake 'jobs:extract_from_eml[lib/job_street_mails/20250911-Teknisi + 19 lowongan kerja baru - Peringatan Peke-1144.eml]'
+
+
+files = Dir.glob("#{Rails.root}/lib/job_street_mails/*.eml")
+not_processed = []
+files.each do |filename|
+  data = JobImporterService.new(filename).call
+  if data.blank?
+    not_processed << { file: filename, data: data }
+  else
+    puts data
+  end
+rescue StandardError => e
+  not_processed << { file: filename, data: data, error: e.message }
+end

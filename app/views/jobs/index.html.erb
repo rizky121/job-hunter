@@ -1,0 +1,79 @@
+<div class="card">
+  <div class="card-header">
+    <h1>Jobs</h1>
+  </div>
+  <div class="card-body">
+    <%= search_form_for @q, url: jobs_path, method: :get, class: "mb-4" do |f| %>
+      <div class="row g-3 align-items-center">
+        <div class="col-auto">
+          <%= f.label :title_cont, "Title", class: "col-form-label" %>
+        </div>
+        <div class="col-auto">
+          <%= f.search_field :title_cont, class: "form-control" %>
+        </div>
+        <div class="col-auto">
+          <%= f.label :company_name_cont, "Company", class: "col-form-label" %>
+        </div>
+        <div class="col-auto">
+          <%= f.search_field :company_name_cont, class: "form-control" %>
+        </div>
+        <div class="col-auto">
+          <%= f.label :location_cont, "Location", class: "col-form-label" %>
+        </div>
+        <div class="col-auto">
+          <%= f.search_field :location_cont, class: "form-control" %>
+        </div>
+        <div class="col-auto">
+          <%= f.submit "Search", class: "btn btn-primary" %>
+        </div>
+        <div class="col-auto">
+          <%= link_to "Export to Excel", export_jobs_path(q: ransack_params, format: :xlsx), class: "btn btn-success" %>
+        </div>
+      </div>
+    <% end %>
+
+    <div class="table-responsive">
+      <table class="table table-striped table-hover">
+        <thead>
+          <tr>
+            <th>No.</th>
+            <th><%= sort_link @q, :title, "Title" %></th>
+            <th>Company</th>
+            <th><%= sort_link @q, :location, "Location" %></th>
+            <th><%= sort_link @q, :salary_range, "Salary" %></th>
+            <th><%= sort_link @q, :posted_date, "Posted" %></th>
+            <th></th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <% @jobs.each_with_index do |job, index| %>
+            <tr>
+              <td><%= index + 1 + (@jobs.current_page - 1) * @jobs.limit_value %></td>
+              <td><%= job.title %></td>
+              <td>
+                <%= link_to job.company.name, job.company if job.company %>
+                <%= link_to '(Google)', job.search_google_link, target: '_blank', rel: 'noopener noreferrer' if job.company %>
+              </td>
+              <td><%= job.location %></td>
+              <td><%= job.salary_range %></td>
+              <td><%= job.posted_date %></td>
+              <td>
+                <div class="btn-group" role="group">
+                  <%= link_to 'Detail', job.job_url, target: '_blank', rel: 'noopener noreferrer', class: "btn btn-secondary btn-sm" if job.job_url %>
+                  <%= link_to 'Show', job, class: "btn btn-info btn-sm" %>
+                  <%= link_to 'Edit', edit_job_path(job), class: "btn btn-warning btn-sm" %>
+                  <%= link_to 'Destroy', job, data: { turbo_method: :delete, turbo_confirm: 'Are you sure?' }, class: "btn btn-danger btn-sm" %>
+                </div>
+              </td>
+            </tr>
+          <% end %>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="d-flex justify-content-center">
+      <%= paginate @jobs %>
+    </div>
+  </div>
+</div>
