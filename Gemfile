@@ -46,7 +46,7 @@ gem "mail"
 gem "caxlsx", "~> 3.2.0"
 gem "caxlsx_rails", "~> 0.6.3"
 # Ransack filters
-gem "ransack", "~> 4.2.1"
+gem "ransack", "~> 4.4.1"
 
 # paginate
 gem "kaminari"
